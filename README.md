@@ -117,3 +117,7 @@ Needs Homebrew `exiftool` at build time (it's copied into the bundle) and Xcode 
 ## Licence
 
 Darkslide is free software under the GNU General Public License v3.0 or later. See `LICENSE`. Forks and derivatives stay open.
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
